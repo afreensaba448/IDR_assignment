@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institute of Digital Risk</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+body{
+line-height:1.6;
+}
+header{
+background:black;
+color:white;
+padding:15px 40px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+img{
+    height: 50px;
+}
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a:hover{
+color:orange;
+}
+.hero h1{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:600px;
+margin:auto;
+margin-bottom:20px;
+}
+
+.btn{
+background:orange;
+color:white;
+padding:12px 25px;
+border:none;
+text-decoration:none;
+border-radius:5px;
+}
+
+.btn:hover{
+background:#ff8c1a;
+}
+
+section{
+padding:60px 20px;
+max-width:1100px;
+margin:auto;
+}
+.cards{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+flex:1;
+min-width:250px;
+border:1px solid #ddd;
+padding:20px;
+border-radius:8px;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.community{
+background:#f5f5f5;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+max-width:400px;
+}
+
+input, textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+button{
+background:black;
+color:white;
+padding:10px;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:orange;
+}
+
+footer{
+text-align:center;
+background:black;
+color:white;
+padding:20px;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:28px;
+}
+
+nav ul{
+flex-direction:column;
+}
+
+}
+
+
+
+
+</style>
+</head>
+
+<body>
+<header>
+<nav>
+
+<img src="logo.svg" alt="IDR Logo">
+
+<ul>
+<li><a href="#hero">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#community">Community</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+<main>
+    <section class="hero" id="hero">
+        <h1>Advancing the Future of Digital Risk</h1>
+<p>
+The Institute of Digital Risk trains and deploys digital risk professionals
+through academic collaboration and real-world industry projects.
+</p>
+<a href="#services" class="btn">Explore Programs</a>
+</section>
+
+<section id="about">
+
+<h2>About IDR</h2>
+
+<p>
+The Institute of Digital Risk (IDR) is an industry-led training and deployment institute
+focused on digital, cyber, and technology risk roles in regulated environments.
+</p>
+
+<p>
+IDR combines academic insight from university partnerships with practical industry
+projects to prepare professionals for high-consequence digital risk challenges.
+</p>
+
+</section>
+
+
+<section id="services">
+
+<h2>Our Model</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Academy</h3>
+<p>
+Training bootcamps and professional programs for students and working professionals
+in cyber and digital risk.
+</p>
+</div>
+
+<div class="card">
+<h3>Innovation & Incubation</h3>
+<p>
+Developing new frameworks, digital risk models, and AI governance practices.
+</p>
+</div>
+
+<div class="card">
+<h3>Advisory Services</h3>
+<p>
+Helping organisations implement global standards such as NIST, ISO 27001
+and other security frameworks.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="community" id="community">
+
+<h2>Community</h2>
+
+<p>
+IDR serves students, early-career professionals and experienced practitioners
+in sectors such as financial services, government and critical infrastructure
+who want to upskill in digital and cyber risk.
+</p>
+
+</section>
+
+<section id="contact">
+
+<h2>Register Interest</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<textarea rows="4" placeholder="Message"></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</section>
+</main>
+<footer>
+
+<p>© 2026 Institute of Digital Risk</p>
+
+</footer>
+
+
+<script>
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+anchor.addEventListener("click", function(e){
+
+e.preventDefault();
+
+document.querySelector(this.getAttribute("href")).scrollIntoView({
+behavior:"smooth"
+});
+
+});
+
+});
+
+</script>
+
+
+</body>
+
+
+</html>
